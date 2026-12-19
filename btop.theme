@@ -9,10 +9,10 @@ theme[hi_fg]="#FFFFFF"
 theme[selected_bg]="#330F15"
 theme[selected_fg]="#FFE600"
 
-theme[inactive_fg]="#665458"
+theme[inactive_fg]="#8A7277"
 theme[graph_text]="#A39296"
 theme[meter_bg]="#080506"
-theme[proc_misc]="#E01E5A"
+theme[proc_misc]="#E32B64"
 
 theme[cpu_box]="#FF2A42"
 theme[mem_box]="#FFB703"

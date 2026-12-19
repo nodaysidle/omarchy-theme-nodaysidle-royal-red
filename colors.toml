@@ -11,7 +11,7 @@ darker_background = "#040203"
 lighter_background = "#171013"
 
 foreground = "#F3EFF1"
-dark_foreground = "#665458"
+dark_foreground = "#8A7277"
 light_foreground = "#A39296"
 bright_foreground = "#FFFFFF"
 
@@ -21,7 +21,7 @@ orange = "#FB8500"
 green = "#00D672"
 cyan = "#00E5FF"
 blue = "#3A86FF"
-magenta = "#E01E5A"
+magenta = "#E32B64"
 brown = "#804E49"
 
 bright_red = "#FF4D63"
